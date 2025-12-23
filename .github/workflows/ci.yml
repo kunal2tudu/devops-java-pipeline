@@ -27,3 +27,6 @@ jobs:
 
     - name: Run System Monitoring Script
       run: bash scripts/system_monitor.sh
+
+    - name: Build Docker Image
+      run: docker build -t devops-java-pipeline .
