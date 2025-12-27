@@ -22,8 +22,8 @@ jobs:
     - name: Build with Maven
       run: mvn -B clean install
 
-    - name: Run Java Application
-      run: mvn exec:java
+    # - name: Run Java Application
+    #   run: mvn exec:java
 
     - name: Run System Monitoring Script
       run: bash scripts/system_monitor.sh

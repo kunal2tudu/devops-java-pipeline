@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevOps System Monitor</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <span class="icon">⚡</span>
+                <h1>System<span class="highlight">Monitor</span></h1>
+            </div>
+            <div id="status-indicator" class="status online">
+                <span class="dot"></span> Online
+            </div>
+        </header>
+
+        <main class="grid">
+            <!-- OS Card -->
+            <div class="card glass">
+                <div class="card-header">
+                    <h2>Operating System</h2>
+                    <span class="card-icon">💻</span>
+                </div>
+                <div class="card-content">
+                    <p id="os-name" class="data-value">Loading...</p>
+                    <p class="data-label">OS Name</p>
+                </div>
+                <!-- Decoration -->
+                <div class="glow-effect"></div>
+            </div>
+
+            <!-- User Card -->
+            <div class="card glass">
+                <div class="card-header">
+                    <h2>User</h2>
+                    <span class="card-icon">👤</span>
+                </div>
+                <div class="card-content">
+                    <p id="user-name" class="data-value">Loading...</p>
+                    <p class="data-label">Current User</p>
+                </div>
+                <div class="glow-effect"></div>
+            </div>
+
+            <!-- Java Version Card -->
+            <div class="card glass">
+                <div class="card-header">
+                    <h2>Java Runtime</h2>
+                    <span class="card-icon">☕</span>
+                </div>
+                <div class="card-content">
+                    <p id="java-version" class="data-value">Loading...</p>
+                    <p class="data-label">Version</p>
+                </div>
+                <div class="glow-effect"></div>
+            </div>
+
+            <!-- CPU Card -->
+            <div class="card glass">
+                <div class="card-header">
+                    <h2>Processor</h2>
+                    <span class="card-icon">🚀</span>
+                </div>
+                <div class="card-content">
+                    <p id="cpu-cores" class="data-value">Loading...</p>
+                    <p class="data-label">Available Cores</p>
+                </div>
+                <div class="glow-effect"></div>
+            </div>
+
+            <!-- Memory Card (Span 2 cols) -->
+            <div class="card glass full-width">
+                <div class="card-header">
+                    <h2>Memory Usage</h2>
+                    <span class="card-icon">💾</span>
+                </div>
+                <div class="card-content">
+                    <div class="memory-stats">
+                        <div class="stat-item">
+                            <span id="free-memory" class="data-value-sm">...</span>
+                            <span class="data-label">Free</span>
+                        </div>
+                        <div class="stat-item">
+                            <span id="total-memory" class="data-value-sm">...</span>
+                            <span class="data-label">Total</span>
+                        </div>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div id="memory-bar" class="progress-bar" style="width: 0%"></div>
+                    </div>
+                </div>
+                <div class="glow-effect"></div>
+            </div>
+        </main>
+        
+        <footer>
+            <p>DevOps Java Pipeline &copy; 2025</p>
+            <button id="refresh-btn" class="btn-refresh">Refresh Data</button>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

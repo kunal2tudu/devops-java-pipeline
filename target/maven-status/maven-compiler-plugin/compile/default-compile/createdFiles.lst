@@ -1,1 +1,3 @@
 com\devops\SystemInfo.class
+com\devops\SystemInfo$InfoHandler.class
+com\devops\SystemInfo$StaticHandler.class
